@@ -48,7 +48,7 @@ pip install -r requirements.txt
 
 FastAPI アプリケーションは `main.py` 内の `app` をエントリーポイントとしています。
 
-```bash
+```bash(サーバ起動コマンド)
 uvicorn main:app --reload --port 8001
 ```
 
